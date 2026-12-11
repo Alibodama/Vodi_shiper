@@ -72,7 +72,7 @@ See [`env.example`](env.example) for placeholder names. Set actual values in you
 2. Never commit real credentials to Git, README files, issues or logs.
 3. Files under `data/` are runtime data and must not be committed.
 4. On an ephemeral host, configure and verify `DATABASE_URL`; otherwise the persistence adapter remains disabled.
-5. Previously committed runtime state and a secret file have been removed from the current branch. Older Git history may still contain them, so treat previous passwords and keys as compromised and rotate them.
+5. Previously committed runtime state and a secret file have been removed from the current branch. Older Git history may still contain them, so treat previous passwords, server tokens and keys as compromised and rotate them. If you need previous server settings, restore them only from a secure backup or persistent volume; do not recommit runtime state.
 
 ## Docker
 
