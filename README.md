@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/vodi-shiper.svg" width="100%" alt="Vodi shiper — ALIBODAMA project preview" />
+</div>
+
 # VodiWalker
 
 <div align="center">
